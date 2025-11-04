@@ -1,0 +1,19 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h2>Insert Topic By Django Forms</h2>
+        <form method="POST">
+            {% csrf_token %}
+
+            {{ ETDJFO.as_p }}
+
+            <input type="submit" value="insert_topic_by_djForm">
+        </form>
+    </center>
+</body>
+</html>
